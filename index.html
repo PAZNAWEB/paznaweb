@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Ouça ao Vivo</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #000;
+      margin: 0;
+    }
+    a.play-button {
+      display: inline-block;
+      padding: 20px 40px;
+      background: #1DB954;
+      color: #fff;
+      font-size: 1.4rem;
+      text-decoration: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    a.play-button:hover {
+      background: #1ed760;
+    }
+  </style>
+</head>
+<body>
+  <audio id="radio" src="https://stm14.voxhd.com.br:11282/stream"></audio>
+  <a href="#" class="play-button" onclick="document.getElementById('radio').play(); return false;">▶ Ouvir Agora</a>
+</body>
+</html>
